@@ -9,6 +9,9 @@
   <a href="https://interactup-ashy.vercel.app/lounge">
     <img src="https://img.shields.io/badge/Open_Lounge-12_Spaces-2b1d31?style=for-the-badge" alt="Open Community Lounge" />
   </a>
+  <a href="https://drive.google.com/file/d/1LJUE2L27397mPXUdC5O4E2VKO76IsLRy/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Walkthrough_Video-Watch_Demo-c9706a?style=for-the-badge&logo=googledrive&logoColor=white" alt="Walkthrough Video" />
+  </a>
   <a href="https://github.com/pallaviXD/InteractUp">
     <img src="https://img.shields.io/badge/GitHub-pallaviXD%2FInteractUp-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
   </a>
@@ -66,6 +69,8 @@
 | **Live Website** | [https://interactup-ashy.vercel.app/](https://interactup-ashy.vercel.app/) |
 | **Community Lounge** | [https://interactup-ashy.vercel.app/lounge](https://interactup-ashy.vercel.app/lounge) |
 | **Source Repository** | [https://github.com/pallaviXD/InteractUp](https://github.com/pallaviXD/InteractUp) |
+| **Google Drive Folder** | [https://drive.google.com/drive/folders/1qH0J0qZnxvSrjvCoFM_mPz3ah9o8K_hO](https://drive.google.com/drive/folders/1qH0J0qZnxvSrjvCoFM_mPz3ah9o8K_hO?usp=sharing) |
+| **Walkthrough Video (MP4)** | [Watch Narrated Demo (3m 49s)](https://drive.google.com/file/d/1LJUE2L27397mPXUdC5O4E2VKO76IsLRy/view?usp=sharing) |
 | **Official Reference** | [https://www.interactup.in/](https://www.interactup.in/) |
 | **Team** | Team Slay (`pallavi051712@gmail.com`) · Round 1 Submission |
 
