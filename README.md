@@ -1,176 +1,212 @@
 <p align="center">
-  <img src="./public/images/interactup-mark.png" alt="InteractUp Logo" width="108" height="108" />
-</p>
-
-<h1 align="center">InteractUp: Reimagined Digital Experience</h1>
-
-<p align="center">
-  <strong>Nobody should find their voice alone.</strong><br/>
-  A story-led landing page and interactive 12-space Community Lounge built for the<br/>
-  <strong>InteractUp Nexus National Hackathon · Round 1: Website Reimagination Challenge</strong>
+  <img src="./docs/banner.png" alt="InteractUp Reimagined Hero Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-19.1-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5.8" />
-  <img src="https://img.shields.io/badge/Vite-6.3-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/WebGL-OGL-d9928d?style=flat-square" alt="OGL WebGL" />
-  <img src="https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Ready" />
+  <a href="https://interactup-ashy.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-interactup--ashy.vercel.app-d9928d?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="https://interactup-ashy.vercel.app/lounge">
+    <img src="https://img.shields.io/badge/Open_Lounge-12_Spaces-2b1d31?style=for-the-badge" alt="Open Community Lounge" />
+  </a>
+  <a href="https://github.com/pallaviXD/InteractUp">
+    <img src="https://img.shields.io/badge/GitHub-pallaviXD%2FInteractUp-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19.1-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-6.3-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/WebGL-OGL-e9958d?style=flat-square" alt="OGL WebGL" />
+  <img src="https://img.shields.io/badge/Team-Slay-48354a?style=flat-square" alt="Team Slay" />
 </p>
 
 ---
 
-## Submission Details
+## Live Preview Gallery
 
-| Field | Details |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://interactup-ashy.vercel.app/">
+        <img src="./docs/landing-dark.jpg" alt="Landing Page Dark Mode" width="100%" />
+      </a>
+      <br /><sub><strong>Landing Page (/)</strong> · Dark Mode &amp; Crystal Network</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://interactup-ashy.vercel.app/">
+        <img src="./docs/landing-light.jpg" alt="Landing Page Light Mode" width="100%" />
+      </a>
+      <br /><sub><strong>Landing Page (/)</strong> · Light Mode Toggle</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://interactup-ashy.vercel.app/lounge">
+        <img src="./docs/lounge-home.jpg" alt="Community Lounge Home" width="100%" />
+      </a>
+      <br /><sub><strong>Community Lounge (/lounge)</strong> · 3D Option Wheel</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://interactup-ashy.vercel.app/lounge">
+        <img src="./docs/speak-booth-glint.jpg" alt="Speak Booth and Glint" width="100%" />
+      </a>
+      <br /><sub><strong>Speak Booth + Glint</strong> · Interactive DitherVeil Companion</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Quick Links
+
+| Item | Link |
 | :--- | :--- |
-| **Team** | Team Slay (`pallavi051712@gmail.com`) |
-| **Competition** | InteractUp Nexus National Hackathon: Website Reimagination Challenge |
-| **Repository** | https://github.com/pallaviXD/InteractUp |
-| **Live Website (Vercel)** | _Add your deployed Vercel URL here after deployment_ |
-| **Walkthrough Video** | _Add your Google Drive / YouTube video link here_ |
-| **Google Drive Folder** | _Add your public Google Drive submission folder link here_ |
+| **Live Website** | [https://interactup-ashy.vercel.app/](https://interactup-ashy.vercel.app/) |
+| **Community Lounge** | [https://interactup-ashy.vercel.app/lounge](https://interactup-ashy.vercel.app/lounge) |
+| **Source Repository** | [https://github.com/pallaviXD/InteractUp](https://github.com/pallaviXD/InteractUp) |
+| **Official Reference** | [https://www.interactup.in/](https://www.interactup.in/) |
+| **Team** | Team Slay (`pallavi051712@gmail.com`) · Round 1 Submission |
 
 ---
 
 ## Upgraded Brand Identity
 
-The InteractUp mark (`public/images/logo.svg` & `public/images/interactup-mark.png`) has been redesigned specifically to pair with the plum, rose-coral, and blush-ivory visual language of this experience while staying crisp from **16px browser favicons** up to **large hero and print displays**:
+<p align="center">
+  <img src="./docs/logo-showcase.png" alt="InteractUp Upgraded Logo Showcase on Dark and Light Backgrounds" width="92%" />
+</p>
 
-- **`U` + `↑` Ribbon:** A sculpted rose-gold gradient stroke forming an open community vessel sweeping smoothly into an upward arrow, representing interaction, shared space, and upward momentum.
-- **`i` Voice Core:** A soft blush-ivory pill and radiant pearl orb nestled at the optical center, representing the individual voice, confidence, and a modern podium/microphone silhouette.
-- **`✦` Ascending Spark:** A minimal 4-point spark echoing *Glint* and the "one small moment" philosophy.
-- **Twilight Glass Squircle:** Deep plum glass container with subtle ambient rose glow, delicate hairline orbital ring, and jewel-fine rim highlight so the mark shines in both **Dark** and **Light** themes.
-
----
-
-## Two Distinct Experiences
-
-### 1. Public Story-Led Landing Page (`/`)
-- **Atmospheric Hero:** Subtle animated frost/crystal facets (`FrostCanvas`), dark/light theme toggle (persisted via `localStorage`), and interactive **Crystal Network** (`CrystalNetwork` + WebGL `CrystalizedBall`) connecting directly to community spaces.
-- **Scroll-Led Narrative:** *Story*, *Why InteractUp*, *Ways to Grow*, *Audience Pathways* (Students, Professionals, Builders), and an interactive **First-Step Picker** that guides visitors to the right space with zero sign-up friction.
-- **Motion Respect:** Honors `prefers-reduced-motion` across all animations and transitions.
-
-### 2. Interactive Community Lounge (`/lounge`)
-A dedicated application workspace with an ambient **`GhostFibers`** WebGL background, a tactile **3D OptionWheel** sidebar, contextual right rail, and **12 curated spaces**:
-
-| # | Space | Highlights |
-| :-: | :--- | :--- |
-| 01 | **Home Lounge** | Video-backed hero, searchable/filterable directory of **13 public initiatives** & **6 live-project tracks**, local-only community polls, program matcher, and official competition highlights |
-| 02 | **Daily Spark** | Two-minute daily habit loop (one prompt, one word, one hello) stored locally with a visual crystal progress indicator |
-| 03 | **Immersion** | Published New Delhi University Immersion Programme details, learning cycle, cohort facts, and proposal links |
-| 04 | **Speak Booth** | Spontaneous 30-second surprise prompt & countdown timer (local no-recording warm-up, clearly linked to the official diagnostic booth) |
-| 05 | **Event Gallery** | Filterable archive of published Leader Talks, Debates & Battles, Reels & Clips, and Workshops & Meetups |
-| 06 | **Streak Arena** | Official rule overview (*loss pauses progress, never erases rank*) paired with a local practice simulator & reflection copy helper |
-| 07 | **Circle Matches** | Official 3-question flow recommending relevant community spaces (transparently flagging fee/cadence differences between public sources) |
-| 08 | **Announcements** | Archived May 2026 notices and centralized official application portal links |
-| 09 | **National Core Committee** | Transcribed 2026–2027 public directory, named session contributors, and published committee benefits |
-| 10 | **Startup Launch** | Builders Launchpad pillars (MVP Testing, Co-Founder Matchmaking, Venture Pitching) plus a private browser-side idea scratchpad |
-| 11 | **Mind Nutrients** | Invite-only peer learning cycle (*study a topic, teach it back in ten minutes*) and official registration links |
-| 12 | **Impact & Brand** | Published claims (clearly distinguished from verified data), collaboration pathways, and pan-India live-project track cards |
+| Symbol | Meaning |
+| :--- | :--- |
+| **`U` + `↑` Ribbon** | Sculpted rose-gold curve uniting an open community vessel with upward momentum |
+| **`i` Voice Core** | Soft blush-ivory orb and pill echoing an individual voice and a modern podium/microphone |
+| **`✦` Ascending Spark** | Minimal 4-point spark referencing *Glint* and the "one small moment" philosophy |
+| **Glass Squircle** | Deep twilight-plum container with subtle orbital ring, crisp from `16px` favicons to `1024px` displays |
 
 ---
 
-## Glint Chat Buddy: Demo Mode Note
+## Architecture & User Flow
 
-Meet **Glint**, the floating interactive companion featuring a real-time **Bayer-dithered `DitherVeil` canvas face** that reveals color as your cursor moves over it.
+<p align="center">
+  <img src="./docs/architecture-flow.png" alt="InteractUp Experience Architecture Diagram" width="100%" />
+</p>
 
-> **API / Demo Disclosure:**  
-> Glint currently runs in **demo mode** using a fast, built-in rule-based knowledge engine (`src/features/botBrain.ts`) grounded directly in InteractUp's public programs and navigation links. The optional serverless LLM endpoint (`server/chat.js`) is **intentionally not connected in this Round 1 deployment** to avoid exposing API keys or unnecessary hosting costs. **Live AI API integration will be enabled once the project is shortlisted, based on demand.**
-
-To enable live AI replies later:
-1. Move `server/chat.js` to `/api/chat.js` as a Vercel Serverless Function.
-2. Add `ANTHROPIC_API_KEY` as a server-side environment variable in Vercel (never inside client code).
-3. Build with `VITE_CHAT_ENDPOINT=/api/chat`.
-
----
-
-## Content Accuracy & Transparency
-
-All official links, program descriptions, gallery titles, committee roles, and archived notices are audited in [`src/siteContent.ts`](./src/siteContent.ts) and [`content-sources.md`](./content-sources.md):
-- Impact metrics are presented strictly as claims published by InteractUp.
-- Speaker-role affiliations (Volvo India, Paytm, Bain & Company) are **not** presented as confirmed partnerships or sponsors.
-- Conflicting public terms (e.g., Connect Circle fees/cadence, Mind Nutrients scheduling) are transparently flagged rather than silently overwritten.
-- Browser-local demos (Speak Booth timer, Streak Arena simulator, polls, Daily Spark, Startup scratchpad) clearly state that no personal data is uploaded or shared.
-
----
-
-## Tech Stack
-
-- **Framework:** React 19 + TypeScript 5.8 + Vite 6
-- **Visuals & Shaders:** OGL (WebGL), custom `GhostFibers`, `CrystalizedBall`, `DitherVeil`, `FrostCanvas`, and `OptionWheel` components
-- **Typography:** `@fontsource/dm-sans`, `@fontsource/dm-serif-display`, Google Fonts (`Marcellus` & `Mulish`)
-- **Deployment:** Static build (`dist/`) with SPA history rewrite (`vercel.json`)
-
----
-
-## Run Locally
-
-```bash
-# Install dependencies (pnpm or npm)
-pnpm install
-# or: npm install
-
-# Start development server at http://localhost:3000
-pnpm dev
-# or: npm run dev
-
-# Type-check and build for production
-pnpm build
-# or: npm run build
-
-# Preview production build locally
-pnpm preview
+```mermaid
+flowchart LR
+  A["/ Landing Page\n(Story, FrostCanvas, CrystalNetwork)"] --> B["First-Step Picker\n(Zero Signup)"]
+  B --> C["/lounge Community Lounge\n(GhostFibers + 3D OptionWheel)"]
+  C --> D["12 Interactive Spaces\n(13 Initiatives & 6 Project Tracks)"]
+  C --> E["Browser-Local Demos\n(Speak Booth, Daily Spark, Polls, Streak)"]
+  A -.-> F["Glint Companion\n(DitherVeil Face · Demo Mode)"]
+  C -.-> F
+  F -. "On Shortlist (Demand)" .-> G["/api/chat Serverless LLM\n(server/chat.js)"]
 ```
 
 ---
 
-## Deploy on Vercel
+## What's Inside (12 Community Spaces)
 
-This repository includes [`vercel.json`](./vercel.json) so direct navigation and refreshes on `/lounge` route cleanly to `index.html`:
+<details open>
+<summary><strong>Explore all 12 spaces inside <code>/lounge</code></strong></summary>
 
-1. Import `https://github.com/pallaviXD/InteractUp` in [Vercel](https://vercel.com/new).
-2. Vercel auto-detects **Vite** (`Build Command: pnpm build` or `npm run build`, `Output Directory: dist`).
-3. Click **Deploy** (no environment variables are required for Round 1 demo mode).
+| # | Space | Highlights |
+| :-: | :--- | :--- |
+| **01** | **Home Lounge** | Video-backed welcome, searchable/filterable directory of **13 initiatives** & **6 live-project tracks**, local polls, program matcher, and competition highlights |
+| **02** | **Daily Spark** | Two-minute daily habit loop (spoken prompt, one word, one hello) persisted locally with a visual crystal meter |
+| **03** | **Immersion** | Published New Delhi University Immersion Programme details, cohort info, learning cycle, and proposal links |
+| **04** | **Speak Booth** | Spontaneous 30-second surprise prompt & live countdown timer (no-recording warm-up linked to the official diagnostic booth) |
+| **05** | **Event Gallery** | Filterable archive of Leader Talks, Debates & Battles, Reels & Clips, and Workshops with clear affiliation notes |
+| **06** | **Streak Arena** | Official rule breakdown (*loss pauses progress, never erases rank*) paired with a local practice simulator & reflection helper |
+| **07** | **Circle Matches** | Three-question matching flow recommending spaces while transparently flagging public form differences |
+| **08** | **Announcements** | Archived May 2026 notices clearly labeled as archive, plus official application portal links |
+| **09** | **National Core Committee** | Public 2026 to 2027 leadership directory, named session contributors, and published committee benefits |
+| **10** | **Startup Launch** | MVP Testing, Co-Founder Matchmaking, and Venture Pitching pillars plus a private browser-side idea scratchpad |
+| **11** | **Mind Nutrients** | Invite-only peer learning cycle (*study a topic, teach it back in ten minutes*) and registration links |
+| **12** | **Impact & Brand** | Published claims (distinct from verified data), pan-India project tracks, and collaboration pathways |
+
+</details>
 
 ---
 
-## Project Structure
+## Glint Companion: Demo Mode Disclosure
+
+> [!NOTE]
+> **API Status:** Glint currently runs in fast offline **demo mode** using built-in rules grounded in InteractUp's public content ([`src/features/botBrain.ts`](./src/features/botBrain.ts)). Live AI API integration ([`server/chat.js`](./server/chat.js)) is intentionally ignored for this Round 1 demo and **will be connected and enabled once the project is shortlisted, based on demand** (zero client-side API key exposure).
+
+<details>
+<summary><strong>How to connect the live LLM backend later</strong></summary>
+
+1. Move `server/chat.js` to `/api/chat.js` as a Vercel Serverless Function.
+2. Add `ANTHROPIC_API_KEY` as a server-side environment variable in Vercel.
+3. Build with `VITE_CHAT_ENDPOINT=/api/chat`.
+
+</details>
+
+---
+
+## Run Locally & Deploy
+
+```bash
+# Install dependencies (pnpm or npm)
+pnpm install
+
+# Start dev server at http://localhost:3000
+pnpm dev
+
+# Type-check & build production bundle
+pnpm build
+```
+
+> [!TIP]
+> **Vercel Deployment:** Import this repo directly at [vercel.com/new](https://vercel.com/new). Framework (`Vite`), build (`pnpm build`), and output (`dist/`) are auto-detected, and [`vercel.json`](./vercel.json) handles SPA routing for `/lounge`. No environment variables are required.
+
+---
+
+<details>
+<summary><strong>Project Structure</strong></summary>
 
 ```text
+├── docs/                            # README banner, logo showcase, diagrams & previews
 ├── public/
 │   ├── images/
-│   │   ├── logo.svg                 # Upgraded primary InteractUp logo & favicon
+│   │   ├── logo.svg                 # Upgraded primary logo & browser favicon
 │   │   ├── interactup-mark.svg      # Matching vector brand mark
 │   │   ├── interactup-mark.png      # Crisp 512×512 PNG export
 │   │   ├── glint.png                # Glint companion portrait
 │   │   └── campus-atmosphere.mp4    # Muted hero background video (+ photo fallbacks)
 │   └── manus-routes.json
-├── server/
-│   └── chat.js                      # Optional future serverless LLM endpoint for Glint
+├── server/chat.js                   # Optional serverless LLM endpoint for Glint
 ├── src/
 │   ├── components/                  # CrystalizedBall, DitherVeil, GhostFibers, InfiniteSpiral, OptionWheel
 │   ├── features/                    # CrystalNetwork, FrostCanvas, DailySpark, Glint, botBrain, Story, Fx, Why
-│   ├── App.tsx                      # Landing (/) and Community Lounge (/lounge) shell & 12 spaces
+│   ├── App.tsx                      # Landing (/) and Community Lounge (/lounge)
 │   ├── siteContent.ts               # Audited public InteractUp source registry
-│   ├── sections.ts                  # Typed Lounge section definitions
 │   └── *.css                        # Experience, upgrade, lux, dark theme & base styles
 ├── architecture.md
 ├── content-sources.md
 ├── requirements.md
-├── vercel.json                      # SPA rewrite for /lounge on Vercel
+├── vercel.json                      # SPA rewrite for /lounge
 └── vite.config.ts
 ```
 
----
+</details>
 
-## Development & AI Tools Disclosure
+<details>
+<summary><strong>Transparency, Content Accuracy & AI Disclosure</strong></summary>
 
-- Built with React, TypeScript, Vite, OGL, and modern web standards.
-- AI coding and media-generation tools were used as assistive accelerators for design iteration, logo vector refinement, documentation drafting, and automated walkthrough video narration/capture. All source code, content accuracy checks, visual polish, and final deployment review were validated before submission.
+- Public claims, links, gallery listings, committee roles, and archived notices are audited in [`src/siteContent.ts`](./src/siteContent.ts) and [`content-sources.md`](./content-sources.md).
+- Impact metrics are shown as claims published by InteractUp, not independently verified measurements.
+- Speaker-role affiliations (Volvo India, Paytm, Bain & Company) are **not** presented as confirmed partnerships or sponsors.
+- Discrepancies between official pages and linked forms are transparently flagged instead of overwritten.
+- Browser-local demos (Speak Booth timer, Streak Arena simulator, Daily Spark, polls, Startup scratchpad) never upload personal data.
+- **AI & Dev Tools:** Built with React, TypeScript, Vite, and OGL. AI tools assisted with design iteration, SVG logo refinement, documentation, and walkthrough video narration/capture. All builds, visuals, and content checks were verified before submission.
+
+</details>
 
 ---
 
 <p align="center">
-  Made with care by <strong>Team Slay</strong> for InteractUp Nexus National Hackathon 2026
+  Built with care by <strong>Team Slay</strong> for the InteractUp Nexus National Hackathon 2026<br />
+  <a href="https://interactup-ashy.vercel.app/">Visit Live Site</a> · <a href="https://interactup-ashy.vercel.app/lounge">Explore the Lounge</a>
 </p>
