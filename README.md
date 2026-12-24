@@ -2,7 +2,7 @@
   <img src="./public/images/interactup-mark.png" alt="InteractUp Logo" width="108" height="108" />
 </p>
 
-<h1 align="center">InteractUp — Reimagined Digital Experience</h1>
+<h1 align="center">InteractUp: Reimagined Digital Experience</h1>
 
 <p align="center">
   <strong>Nobody should find their voice alone.</strong><br/>
@@ -25,7 +25,7 @@
 | Field | Details |
 | :--- | :--- |
 | **Team** | Team Slay (`pallavi051712@gmail.com`) |
-| **Competition** | InteractUp Nexus National Hackathon — Website Reimagination Challenge |
+| **Competition** | InteractUp Nexus National Hackathon: Website Reimagination Challenge |
 | **Repository** | https://github.com/pallaviXD/InteractUp |
 | **Live Website (Vercel)** | _Add your deployed Vercel URL here after deployment_ |
 | **Walkthrough Video** | _Add your Google Drive / YouTube video link here_ |
@@ -37,8 +37,8 @@
 
 The InteractUp mark (`public/images/logo.svg` & `public/images/interactup-mark.png`) has been redesigned specifically to pair with the plum, rose-coral, and blush-ivory visual language of this experience while staying crisp from **16px browser favicons** up to **large hero and print displays**:
 
-- **`U` + `↑` Ribbon:** A sculpted rose-gold gradient stroke forming an open community vessel sweeping smoothly into an upward arrow — representing interaction, shared space, and upward momentum.
-- **`i` Voice Core:** A soft blush-ivory pill and radiant pearl orb nestled at the optical center — representing the individual voice, confidence, and a modern podium/microphone silhouette.
+- **`U` + `↑` Ribbon:** A sculpted rose-gold gradient stroke forming an open community vessel sweeping smoothly into an upward arrow, representing interaction, shared space, and upward momentum.
+- **`i` Voice Core:** A soft blush-ivory pill and radiant pearl orb nestled at the optical center, representing the individual voice, confidence, and a modern podium/microphone silhouette.
 - **`✦` Ascending Spark:** A minimal 4-point spark echoing *Glint* and the "one small moment" philosophy.
 - **Twilight Glass Squircle:** Deep plum glass container with subtle ambient rose glow, delicate hairline orbital ring, and jewel-fine rim highlight so the mark shines in both **Dark** and **Light** themes.
 
@@ -71,7 +71,7 @@ A dedicated application workspace with an ambient **`GhostFibers`** WebGL backgr
 
 ---
 
-## Glint Chat Buddy — Demo Mode Note
+## Glint Chat Buddy: Demo Mode Note
 
 Meet **Glint**, the floating interactive companion featuring a real-time **Bayer-dithered `DitherVeil` canvas face** that reveals color as your cursor moves over it.
 
@@ -131,7 +131,7 @@ This repository includes [`vercel.json`](./vercel.json) so direct navigation and
 
 1. Import `https://github.com/pallaviXD/InteractUp` in [Vercel](https://vercel.com/new).
 2. Vercel auto-detects **Vite** (`Build Command: pnpm build` or `npm run build`, `Output Directory: dist`).
-3. Click **Deploy** — no environment variables are required for Round 1 demo mode.
+3. Click **Deploy** (no environment variables are required for Round 1 demo mode).
 
 ---
 

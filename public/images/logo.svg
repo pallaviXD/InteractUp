@@ -122,7 +122,7 @@
       transform="translate(-1.6, -1.6)"
     />
 
-    <!-- Inner voice-bar ('i' stem — balanced pill) -->
+    <!-- Inner voice-bar ('i' stem, balanced pill) -->
     <path
       d="M55.5 60.5V77"
       stroke="url(#ivory)"
