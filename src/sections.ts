@@ -1,0 +1,1 @@
+export type Section = 'Home Lounge' | 'Daily Spark' | 'Immersion' | 'Speak Booth' | 'Event Gallery' | 'Streak Arena' | 'Circle Matches' | 'Announcements' | 'National Core Committee' | 'Startup Launch' | 'Mind Nutrients' | 'Impact & Brand'

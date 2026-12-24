@@ -1,0 +1,29 @@
+/* Dark theme (default). Loaded last; everything is scoped to the dark classes, so light mode is unchanged. */
+.brand-emblem,.landing-mark{background:none;box-shadow:none;overflow:visible}
+.landing-mark img,.brand-emblem img{width:100%;height:100%;display:block}
+.landing-page .landing-theme{display:inline-flex!important;align-items:center;gap:6px}
+
+.landing-page.landing-night,.app-shell.night{background:linear-gradient(160deg,#1d1422,#2b1d33 55%,#221726)!important;color:#f6e6e8}
+.landing-night .landing-nav{background:#1d1422f2!important;border-color:#47354d}
+.landing-night .landing-footer{border-top:1px solid #47354d}
+.landing-night .landing-wordmark,.landing-night .landing-wordmark *{color:#fbeae8}
+.landing-night .landing-enter{background:#f3c9c5;color:#241827}
+.landing-page.landing-night main :is(section,section h1,section h2,section h3,section p,.feelings span,.feelings){color:#f6e6e8!important;text-shadow:none}
+.landing-night h1 *,.landing-night h2 *{color:inherit!important;-webkit-text-fill-color:currentColor}
+.landing-night h2{background:none!important;-webkit-text-fill-color:currentColor}
+.landing-page.landing-night main .landing-hero .feelings span{color:#f0a9a2!important}
+.landing-page.landing-night main .landing-hero .landing-copy>p:not(.feelings){color:#d9c3d0!important}
+.landing-night .landing-hero :is(.landing-caption span,.landing-proof,.landing-proof *,.landing-scroll){color:#d9c3d0!important}
+.landing-page.landing-night main .landing-primary,.landing-night .feel button:hover,.landing-night .feel button[aria-pressed=true]{background:#f3c9c5!important;color:#241827!important}
+.landing-night .landing-secondary,.landing-night .landing-secondary *{color:#fbeae8!important}
+.landing-page.landing-night :is(.why details,.path li,.journey-step,.audience-card,.pathway-picker,.picker-result){background:#35253ce6!important;border-color:#5a4361!important;box-shadow:none}
+.landing-night :is(.why summary,.why details span,.path li p,.journey-step p,.journey-step>button,.audience-card p,.audience-card>span,.audience-card>button,.picker-prompt span,.picker-prompt b,.picker-result *){color:#e8d3dc!important}
+.landing-night .feel button,.landing-night .picker-options button{background:#47324d;border-color:#6d5274;color:#fbeae8!important}
+.landing-night .picker-options button *{color:inherit!important}
+.landing-night .picker-options button:hover,.landing-night .picker-options button.chosen{background:#634669;border-color:#e9958d}
+
+.night .main-column{background:transparent!important}
+.night .topbar,.night .topbar *{color:#f6e6e8}
+.night .main-column :is(h1,h2,h3):not(.lounge-hero *){color:#fbeae8;-webkit-text-fill-color:currentColor;background:none}
+.night .main-column h1 *,.night .main-column h2 *{color:inherit;-webkit-text-fill-color:currentColor;background:none}
+.landing-night .story-opening>a,.landing-night .landing-footer>a{color:#f3c9c5!important}
